@@ -1,6 +1,13 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "DEWFLY ROBOTIK",
+  "packageName": "com.web2apk.dewflyrobotik9tvt",
+  "orientation": "portrait",
+  "permissions": [
+    "camera",
+    "location",
+    "file_manager",
+    "bluetooth",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
